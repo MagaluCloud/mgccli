@@ -14,7 +14,7 @@ jobs:
       S3_BUCKET: magalu-apt
       S3_ACCESS_KEY: ${{ secrets.S3_ACCESS_KEY_ID }}
       S3_SECRET_KEY: ${{ secrets.S3_SECRET_ACCESS_KEY }}
-      S3_ENDPOINT: br-se1.magaluobjects.com
+      S3_ENDPOINT: https://br-se1.magaluobjects.com
       S3_REGION: us-east-1 # For S3-compatible storage, often a placeholder region like us-east-1 works
       APTLY_REPO_NAME: mgccli
       DIST_NAME: stable
